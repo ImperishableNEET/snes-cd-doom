@@ -1,6 +1,8 @@
 # SNES-CD Doom
 
-A MIPS I Doom port for the fictional 21.477 MHz SNES-CD from RySenkari and Nivek’s [Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start.381232/). This repository owns the guest engine, disc builder, Freedoom player and Relay Service test fixtures. The [console and SDK](https://github.com/ImperishableNEET/player-two-start-snes-cd) are maintained separately.
+A MIPS I Doom port for the fictional 21.477 MHz SNES-CD from RySenkari and Nivek’s [Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start-an-snes-cd-timeline.280151/). This repository owns the guest engine, disc builder, Freedoom player and Relay Service test fixtures. The [console and SDK](https://github.com/ImperishableNEET/player-two-start-snes-cd) are maintained separately.
+
+The authors also posted a [collected edition of Player Two Start](https://www.alternatehistory.com/forum/threads/player-two-start.381232/).
 
 ## Play Freedoom
 
