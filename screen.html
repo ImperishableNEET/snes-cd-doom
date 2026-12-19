@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relay Service · SNES-CD</title>
+<style>
+:root{color-scheme:dark;background:#101419;color:#ebe8da;font:16px system-ui}
+body{margin:0}main{max-width:1120px;margin:0 auto;padding:34px 24px}header{border-bottom:1px solid #485352;display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px}
+h1{margin:0 0 14px;font-weight:850;line-height:1;font-size:clamp(32px,7vw,59px);letter-spacing:-.055em}header p,small,#meter{color:#b0cac3;font:13px Consolas,monospace}
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 246px;gap:21px;align-items:start}
+.video{position:relative;background:#060b0d;border:1px solid #394a47;isolation:isolate;overflow:hidden;display:flex;justify-content:center}
+canvas{width:100%;aspect-ratio:4/3;image-rendering:pixelated}canvas:fullscreen{height:100vh;width:min(100vw,133.33vh);margin:auto}
+#message{position:absolute;inset:0;display:grid;place-items:center;background:#070b11b3;padding:30px;color:#ffcf74;text-align:center;font-weight:700}#message[hidden]{display:none}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}button,select{font:600 14px system-ui;background:#262f31;border:1px solid #505a56;color:#ecf2ed;border-radius:5px;padding:9px 11px;cursor:pointer}
+button:hover,select:hover{border-color:#ffcc72}button:disabled{opacity:.42;cursor:default}
+aside{border-left:1px solid #485352;padding-left:19px}aside h2{margin:0 0 12px;font-size:18px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:9px 13px;margin:0 0 18px;color:#cdd7cb;font-size:14px}dt{font-weight:700;color:#fcce81}dd{margin:0}
+#meter{white-space:pre-line;line-height:1.6;border-top:1px solid #485352;padding-top:10px}
+p{color:#cdd7cb;line-height:1.45}
+@media(max-width:760px){.grid{grid-template-columns:1fr}aside{border:0;padding:0}main{padding:19px 12px}header p{display:none}}
+</style></head><body><main>
+<header><h1>Relay Service</h1><p>SNES-CD / DOOM ENGINE TEST</p></header>
+<div class="grid"><section>
+<div class="video"><canvas height="224" aria-label="Gameplay"></canvas><div id="message" role="status">Starting the SNES-CD…</div></div>
+<nav><button id="retry">Retry from RAM</button><button id="pause">Pause</button><button id="expand">Expand</button><select aria-label="Disc image" id="disc"><option>Original disc</option><option>Alternate wall disc</option></select><button id="boot">Cold boot</button></nav>
+</section><aside><h2>Controls</h2><dl><dt>↑ ↓</dt><dd>Move</dd><dt>← →</dt><dd>Turn</dd><dt>X</dt><dd>Fire</dd><dt>C</dt><dd>Use door or switch</dd><dt>Enter</dt><dd>Retry from RAM</dd><dt>Space</dt><dd>Pause</dd></dl>
+<p>Clear the two rooms. Open the doors and use the relay switch on the far wall.</p>
+<div id="meter"></div></aside></div>
+</main><script>/*scripts*/</script></body></html>

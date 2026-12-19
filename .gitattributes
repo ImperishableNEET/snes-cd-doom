@@ -1,0 +1,5 @@
+snes-vendor/snes9x.js -text
+*.wasm binary
+*.wad binary
+*.n32 binary
+*.gz binary
