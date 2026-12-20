@@ -57,7 +57,7 @@ function makePlayerAudio() {
  function startMusic(deck, cd) {
   if (!cd.emitting || !cd.active) return;
   const entry = cd.tracks[cd.number - 2];
-  if (!cdBuffers.has(deck)) cdBuffers.set(deck, new Map());
+  if (!cdBuffers.has(deck)) cdBuffers.set(deck, new WeakMap());
   const buffers = cdBuffers.get(deck);
   if (!buffers.has(entry)) {
    const data = new DataView(deck.disc.buffer, deck.disc.byteOffset + deck.end + entry.offset * 4,

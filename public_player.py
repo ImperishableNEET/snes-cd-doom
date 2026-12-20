@@ -13,6 +13,7 @@ def build(out):
     parts = ["/*\n" + licenses.replace("*/", "* /") + "\n*/", snes_script()]
     parts.extend((ROOT / (name + ".js")).read_text(encoding="utf-8") for name in names)
     parts.append((HERE / "player-audio.js").read_text(encoding="utf-8"))
+    parts.append((HERE / "player-controller.js").read_text(encoding="utf-8"))
     parts.append("const discs = [null];")
     js = (HERE / "player.js").read_text(encoding="utf-8")
     start = js.index("  const encoded=discs[")
@@ -28,6 +29,11 @@ def build(out):
     html = html.replace('<select aria-label="Disc image" id="disc">', '<select hidden aria-label="Disc image" id="disc">')
     html = html.replace("Clear the two rooms. Open the doors and use the relay switch on the far wall.",
                         "Open the Freedoom disc from the release, then enable audio.")
+    html = html.replace("<dt>Enter on gameplay</dt>",
+                        "<dt>1–7</dt><dd>Select weapon</dd><dt>Enter on gameplay</dt>")
+    html = html.replace('<div id="meter">', '<p>Controller: move with the left stick or D-pad, '
+                        'turn with the right stick or D-pad. On a standard layout, use the east button '
+                        'to interact, west or right trigger to fire, and north to cycle weapons.</p>\n<div id="meter">')
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html.replace("/*scripts*/", "\n".join(parts)), encoding="utf-8")
 

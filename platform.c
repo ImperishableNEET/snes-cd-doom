@@ -615,7 +615,7 @@ static void run_fixed_tics(void) {
    mouse+=(int)(pointer^2048u)-2048;
    cadence->last_frame=drained;
    if((pad&12)==8&&(old_pad&12)!=8){
-    G_DeferedInitNew(sk_medium,PTS_START_EPISODE?PTS_START_EPISODE:1,PTS_START_MAP);
+    G_DeferedInitNew(gameskill,PTS_START_EPISODE?PTS_START_EPISODE:1,PTS_START_MAP);
     telemetry->retries++;
     telemetry->phase=3;
     exited=0;

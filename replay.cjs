@@ -47,7 +47,7 @@ function machine(file,sound=()=>{}){
   return Object.fromEntries(keys.map((key,i)=>[key,deck.dv.getUint32(0x600+i*4,true)]));
  }
  function picture(){
-  const out=new Uint32Array(256*224);
+  const out=new Uint32Array(deck.width*224);
   deck.scan(out);
   return Buffer.from(out.buffer);
  }

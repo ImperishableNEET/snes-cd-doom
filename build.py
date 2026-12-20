@@ -197,6 +197,9 @@ def build(args):
             from visplane_patch import apply_pool
             apply_exact(src)
             apply_pool(src, stress=args.visplane_stress)
+            if args.accelerate:
+                from column_bounds import patch as bound_columns
+                bound_columns(src)
         if args.profile:
             from profile_engine import instrument
             instrument(src)

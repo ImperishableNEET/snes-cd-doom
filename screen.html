@@ -18,9 +18,10 @@ p{color:#cdd7cb;line-height:1.45}
 </style></head><body><main>
 <header><h1>Relay Service</h1><p>SNES-CD / DOOM ENGINE TEST</p></header>
 <div class="grid"><section>
-<div class="video"><canvas height="224" aria-label="Gameplay"></canvas><div id="message" role="status">Starting the SNES-CD…</div></div>
-<nav><button id="retry">Retry from RAM</button><button id="pause">Pause</button><button id="expand">Expand</button><select aria-label="Disc image" id="disc"><option>Original disc</option><option>Alternate wall disc</option></select><button id="boot">Cold boot</button></nav>
-</section><aside><h2>Controls</h2><dl><dt>↑ ↓</dt><dd>Move</dd><dt>← →</dt><dd>Turn</dd><dt>X</dt><dd>Fire</dd><dt>C</dt><dd>Use door or switch</dd><dt>Enter</dt><dd>Retry from RAM</dd><dt>Space</dt><dd>Pause</dd></dl>
+<div class="video"><canvas id="gameplay" height="224" tabindex="0" aria-label="Gameplay"></canvas><div id="message" role="status">Starting the SNES-CD…</div></div>
+<nav><button id="retry">Restart level</button><button id="pause">Pause</button><button id="expand">Expand</button><select aria-label="Disc image" id="disc"><option>Original disc</option><option>Alternate wall disc</option></select><button id="boot">Cold boot</button></nav>
+</section><aside><h2>Controls</h2><dl><dt>↑ ↓</dt><dd>Move</dd><dt>← →</dt><dd>Turn</dd><dt>X</dt><dd>Fire</dd><dt>C</dt><dd>Use door or switch</dd><dt>Enter on gameplay</dt><dd>Restart level</dd><dt>Space</dt><dd>Pause</dd></dl>
+<p>Click the gameplay area or Tab to Gameplay to give it keyboard focus.</p>
 <p>Clear the two rooms. Open the doors and use the relay switch on the far wall.</p>
 <div id="meter"></div></aside></div>
 </main><script>/*scripts*/</script></body></html>
